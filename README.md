@@ -5,7 +5,7 @@
 <h1 align="center">MatchCrew</h1>
 
 <p align="center">
-  <b>A marketplace app that finds substitutes for game-day duties at the scorer's table.<br>Starting with basketball in Karlsruhe.</b>
+  <b>The matchmaking platform for scorer's table officials and referees in basketball.<br>Hand over your game-day duty or take one on, anywhere in Germany.</b>
 </p>
 
 <p align="center">
@@ -205,7 +205,7 @@ More projects on my [GitHub profile](https://github.com/adriannoahwimmer). Conta
 <details>
 <summary><b>Kurzfassung auf Deutsch</b></summary>
 
-MatchCrew findet Ersatz für Spieltagsdienste am Kampfgericht, zum Start für Basketball in Karlsruhe. Wer einen Dienst
+MatchCrew ist die Vermittlungsplattform für Kampfgericht und Schiedsrichter im Basketball, in ganz Deutschland. Wer einen Dienst
 nicht selbst übernehmen kann, schreibt ihn als Gesuch aus. Helfer in der Nähe fragen an oder werden über ihr Angebot
 eingeladen. Nach der Zusage werden beide erinnert und bewerten sich nach dem Spiel. Bezahlt wird direkt untereinander.
 

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MatchCrew</title>
-<meta name="description" content="MatchCrew findet Ersatz für deinen Spieltagsdienst am Kampfgericht. Zum Start für Basketball in Karlsruhe und Umgebung.">
+<meta name="description" content="MatchCrew ist die Vermittlungsplattform für Kampfgericht und Schiedsrichter im Basketball. Dienst abgeben oder übernehmen, in ganz Deutschland.">
 <meta property="og:title" content="MatchCrew">
-<meta property="og:description" content="Spieltagsdienst abgeben oder übernehmen · Basketball · Karlsruhe">
+<meta property="og:description" content="Vermittlungsplattform für Kampfgericht &amp; Schiris im Basketball · Dienst abgeben oder übernehmen">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://adriannoahwimmer.github.io/matchcrew-demo/">
 <meta property="og:image" content="https://adriannoahwimmer.github.io/matchcrew-demo/screenshots/og.png">
@@ -257,8 +257,8 @@ footer p { margin: 0 0 4px; }
       <div id="hero-tile"></div>
       <div class="hero-lead">
         <h1>Wer sitzt heute am Kampfgericht?</h1>
-        <p>MatchCrew findet Ersatz für deinen Spieltagsdienst. Wer einen Dienst nicht selbst übernehmen kann, schreibt ihn als Gesuch aus. Wer Zeit hat, fragt an und verdient sich etwas dazu.</p>
-        <p class="muted">Zum Start für Basketball in Karlsruhe und Umgebung.</p>
+        <p>MatchCrew ist die Vermittlungsplattform für Kampfgericht und Schiedsrichter im Basketball. Wer einen Dienst nicht selbst übernehmen kann, schreibt ihn als Gesuch aus. Wer Zeit hat, fragt an und verdient sich etwas dazu.</p>
+        <p class="muted">Für Basketball in ganz Deutschland. Android-App im Play Store, auf dem iPhone und am Laptop im Browser.</p>
         <div class="actions">
           <a class="btn btn-primary" href="app/">App holen</a>
           <a class="btn btn-secondary" href="#demo">Demo ausprobieren</a>
@@ -448,10 +448,10 @@ footer p { margin: 0 0 4px; }
           <p class="small muted">Über 4.000 Hallen aus OpenStreetMap, direkt im Gesuch suchbar.</p></li>
         <li><div class="row-top"><h3 class="heading">Liga, Lizenzstufen und Treffpunkt</h3><span class="badge badge-success"><svg class="icon" aria-hidden="true"><use href="#i-circle-check"/></svg>Erledigt</span></div>
           <p class="small muted">Die Liga setzt Mindestlizenz und Treffpunkt nach den Ausschreibungen 2026/27, von der Kreisliga bis zur NBBL.</p></li>
-        <li><div class="row-top"><h3 class="heading">Geschlossener Test</h3><span class="badge badge-accent">Läuft</span></div>
-          <p class="small muted">Android-App bei Google Play und Web-Version, mit Testern aus dem Karlsruher Basketball, bis etwa 15. November. Weitere Tester sind willkommen: <a href="app/">hier mitmachen</a>.</p></li>
-        <li><div class="row-top"><h3 class="heading">Start im Play Store</h3><span class="badge badge-accent">Als Nächstes</span></div>
-          <p class="small muted">Nach dem Test öffentlich für Android und im Browser.</p></li>
+        <li><div class="row-top"><h3 class="heading">Geschlossener Test</h3><span class="badge badge-success"><svg class="icon" aria-hidden="true"><use href="#i-circle-check"/></svg>Erledigt</span></div>
+          <p class="small muted">Android-App bei Google Play und Web-Version, mit Testern aus dem Vereinsbasketball, bis Mitte November.</p></li>
+        <li><div class="row-top"><h3 class="heading">Start im Play Store</h3><span class="badge badge-accent">Jetzt</span></div>
+          <p class="small muted">Öffentlich für Android im Play Store und im Browser, für ganz Deutschland.</p></li>
         <li><div class="row-top"><h3 class="heading">iPhone-App</h3><span class="badge badge-neutral">Geplant</span></div>
           <p class="small muted">Danach für iOS. Bis dahin läuft MatchCrew auf dem iPhone im Browser.</p></li>
       </ol>
@@ -472,7 +472,7 @@ footer p { margin: 0 0 4px; }
   </main>
 
   <footer class="small muted">
-    <p>© 2026 MatchCrew · Entwickelt von <a href="https://github.com/adriannoahwimmer">Adrian Wimmer</a> in Karlsruhe</p>
+    <p>© 2026 MatchCrew · Entwickelt von <a href="https://github.com/adriannoahwimmer">Adrian Wimmer</a></p>
     <p>Diese Seite setzt keine Cookies und lädt keine Inhalte von anderen Servern.</p>
     <p><a href="https://www.instagram.com/matchcrew.de/">Instagram @matchcrew.de</a> · <a href="impressum.html">Impressum</a> und <a href="impressum.html#datenschutz">Datenschutz</a></p>
   </footer>
@@ -518,26 +518,26 @@ footer p { margin: 0 0 4px; }
   const club = { id: "p4", name: "BG Musterhausen", club: true, rating: "4,6", count: 21, done: 30 };
 
   const requests = [
-    { id: "r1", role: "Anschreiber (Tablet)", price: 15, venue: "Sporthalle Musterstraße", place: "Karlsruhe-Durlach", km: 4,
+    { id: "r1", role: "Anschreiber (Tablet)", price: 15, venue: "Sporthalle Musterstraße", place: "Musterstadt-Nord", km: 4,
       kickoff: at(sat, 15), team: "U16 Oberliga, Heimspiel", lead: 30, license: true, by: lena },
-    { id: "r2", role: "Zeitnehmer", price: 20, venue: "Sporthalle am Testplatz", place: "Karlsruhe-Mühlburg", km: 3,
+    { id: "r2", role: "Zeitnehmer", price: 20, venue: "Sporthalle am Testplatz", place: "Musterstadt-Mitte", km: 3,
       kickoff: at(tomorrow, 19, 30), team: "Herren Kreisliga, Heimspiel", by: max },
-    { id: "r3", role: "Kampfgericht (Position egal)", price: 0, venue: "Halle am Beispielweg", place: "Ettlingen", km: 9,
+    { id: "r3", role: "Kampfgericht (Position egal)", price: 0, venue: "Halle am Beispielweg", place: "Beispielhausen", km: 9,
       kickoff: at(sun, 11), team: "U14 Oberliga, Heimspiel", lead: 30, by: club },
-    { id: "r4", role: "24-Sekunden-Zeitnehmer", price: 15, venue: "Schulsporthalle Beispielallee", place: "Bruchsal", km: 22,
+    { id: "r4", role: "24-Sekunden-Zeitnehmer", price: 15, venue: "Schulsporthalle Beispielallee", place: "Testingen", km: 22,
       kickoff: at(sat, 17), team: "Damen Landesliga, Heimspiel", by: jonas },
-    { id: "r5", role: "Schiedsrichter", price: 30, venue: "Halle am Beispielweg", place: "Ettlingen", km: 9,
+    { id: "r5", role: "Schiedsrichter", price: 30, venue: "Halle am Beispielweg", place: "Beispielhausen", km: 9,
       kickoff: at(sun, 13), team: "U18 Bezirksliga, Heimspiel", by: club },
   ].map((r) => ({ ...r, meet: new Date(r.kickoff - (r.lead || 15) * MIN), end: new Date(+r.kickoff + 100 * MIN) }))
    .sort((a, b) => a.kickoff - b.kickoff);
 
   const offers = [
     { id: "o1", by: { id: "p5", name: "Mia S.", rating: "4,7", count: 5, done: 6 }, roles: "Kampfgericht (Position egal), Zeitnehmer",
-      place: "Karlsruhe", radius: 20, day: sat, from: 11, to: 20, price: 10 },
+      place: "Musterstadt", radius: 20, day: sat, from: 11, to: 20, price: 10 },
     { id: "o2", by: { id: "p6", name: "Emre T.", done: 0 }, roles: "Anschreiber (Tablet)", license: true,
-      place: "Karlsruhe", radius: 10, day: sat, from: 14, to: 18, price: 15 },
+      place: "Musterstadt", radius: 10, day: sat, from: 14, to: 18, price: 15 },
     { id: "o3", by: { id: "p7", name: "Paul R.", rating: "5,0", count: 3, done: 3 }, roles: "Schiedsrichter",
-      place: "Ettlingen", radius: 15, day: sun, from: 10, to: 16, price: 25 },
+      place: "Beispielhausen", radius: 15, day: sun, from: 10, to: 16, price: 25 },
   ];
 
   const FILTERS = {
@@ -674,7 +674,7 @@ footer p { margin: 0 0 4px; }
     </div></li>`;
 
     const noun = state.tab === "requests" ? (items.length === 1 ? "Gesuch" : "Gesuche") : (items.length === 1 ? "Angebot" : "Angebote");
-    $("#count").textContent = `${items.length} ${noun} in der Beispielregion Karlsruhe`;
+    $("#count").textContent = `${items.length} ${noun} in der Beispielregion Musterstadt`;
 
     if (state.roll) {
       document.querySelector(`[data-tile="${state.roll}"]`)?.classList.add("roll");
