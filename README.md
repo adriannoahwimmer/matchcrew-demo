@@ -11,13 +11,14 @@
 <p align="center">
   <a href="https://adriannoahwimmer.github.io/matchcrew-demo/">Landing page</a> ·
   <a href="https://adriannoahwimmer.github.io/matchcrew-demo/#demo">Click demo</a> ·
+  <a href="https://play.google.com/store/apps/details?id=de.matchcrew.app">Google Play</a> ·
   <a href="https://matchcrew.expo.app">Live web version</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#architecture">Architecture</a>
 </p>
 
 <p align="center">
-  <img alt="Status: closed test on Google Play" src="https://img.shields.io/badge/status-closed%20test%20on%20Google%20Play-F26B21">
+  <img alt="Status: live on Google Play" src="https://img.shields.io/badge/status-live%20on%20Google%20Play-F26B21">
   <img alt="Platforms: Android, Web, iOS next" src="https://img.shields.io/badge/platforms-Android%20%C2%B7%20Web%20%C2%B7%20iOS%20next-172033">
   <img alt="Expo SDK 57" src="https://img.shields.io/badge/Expo-SDK%2057-172033?logo=expo">
   <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-172033?logo=typescript">
@@ -70,7 +71,7 @@ backend call with demo data.
 
 ## What works today
 
-All features of the MVP scope are implemented. The Android app has been in a closed test on Google Play since 29 October 2026.
+All features of the MVP scope are implemented. The Android app has been publicly available on Google Play since 28 November 2026, after a closed test with 12+ testers.
 
 | Area | What it does |
 |---|---|
@@ -99,9 +100,10 @@ it is merged.
 | Email notifications | Outbox, edge function, reminders, chat digest, daily budget | done |
 | Build foundation | EAS build profiles, app ID, over-the-air updates with fingerprinting, Sentry (EU) | done |
 | Push notifications | Expo push, permission primer, deep links into the right screen | done |
-| Production and closed test | Production database, every merge goes live automatically, closed test on Google Play with 12+ testers for 14 days | running since 29 Oct 2026 |
+| Production and closed test | Production database, every merge goes live automatically, closed test on Google Play with 12+ testers for 14 days | done |
 | Leagues and licenses | League per request with the required scorer license level, meeting time per request, sports halls across Germany from OpenStreetMap | done |
-| Release | Production access on Google Play, Android and web, then iOS | next |
+| Release | Production access on Google Play, public release for Android and web | live since 28 Nov 2026 |
+| iOS | App Store release | next |
 
 ## Architecture
 
@@ -210,7 +212,7 @@ nicht selbst übernehmen kann, schreibt ihn als Gesuch aus. Helfer in der Nähe 
 eingeladen. Nach der Zusage werden beide erinnert und bewerten sich nach dem Spiel. Bezahlt wird direkt untereinander.
 
 - **Stand:** Alle Funktionen des MVP sind umgesetzt, auch Push-Benachrichtigungen. Die Android-App ist seit dem
-  29.10.2026 im geschlossenen Test bei Google Play. Als Nächstes kommen der Release für Android und Web, dann iOS.
+  28.11.2026 öffentlich im Play Store, die Web-Version läuft im Browser. Als Nächstes kommt iOS.
 - **Technik:** Expo und React Native mit TypeScript für Android, iOS und Web aus einer Codebasis, Supabase in Frankfurt,
   Tests mit Jest und pgTAP, CI mit GitHub Actions.
 - **Arbeitsweise:** Produkt, Anforderungen, Entscheidungen und Abnahme liegen bei mir; den Code schreibt Claude

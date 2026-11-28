@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MatchCrew holen</title>
-<meta name="description" content="MatchCrew im Browser nutzen oder als Android-Beta-Tester im Play Store laden.">
+<meta name="description" content="MatchCrew kostenlos im Play Store laden oder direkt im Browser nutzen.">
 <meta property="og:title" content="MatchCrew holen">
-<meta property="og:description" content="Im Browser starten oder Android-Beta-Tester werden">
+<meta property="og:description" content="Android-App im Play Store oder direkt im Browser">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://adriannoahwimmer.github.io/matchcrew-demo/screenshots/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,15 +52,6 @@ h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 2
   background: var(--ball); color: #fff; transition: background .15s;
 }
 .btn:active { background: var(--ball-dark); }
-.btn.sek { background: var(--tafel); }
-.btn.sek:active { background: var(--tafel-pressed); }
-ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
-li { display: grid; grid-template-columns: 32px 1fr; gap: 12px; align-items: start; }
-.nr { width: 32px; height: 32px; border-radius: 50%; background: var(--tafel); color: #fff; display: grid; place-items: center; font-weight: 600; margin-top: 2px; }
-li b { display: block; }
-li small { display: block; color: var(--grau); font-size: 14px; margin: 2px 0 8px; }
-.hinweis { margin: 16px 0 0; padding: 12px 14px; background: var(--halle); border-radius: 10px; font-size: 14px; color: var(--grau); }
-.hinweis strong { color: var(--tafel); }
 .mehr { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 16px; background: var(--tafel); color: #fff; text-decoration: none; transition: background .15s; }
 .mehr:active { background: var(--tafel-pressed); }
 .mehr svg { flex: none; width: 40px; height: 40px; }
@@ -98,26 +89,9 @@ footer a { color: var(--grau); }
 
   <section class="card" id="android">
     <span class="tag hidden">Für dein Gerät</span>
-    <h2>Android-App (Beta)</h2>
-    <p class="sub">Werde Tester und lade die App aus dem Play Store.</p>
-    <ol>
-      <li><span class="nr">1</span><div>
-        <b>Testgruppe beitreten</b>
-        <small>Mit deinem Google-Konto auf „Gruppe beitreten“ tippen.</small>
-        <a class="btn sek" href="https://groups.google.com/g/matchcrew-tester">Google Group öffnen</a>
-      </div></li>
-      <li><span class="nr">2</span><div>
-        <b>Test freischalten</b>
-        <small>Auf „Tester werden“ tippen.</small>
-        <a class="btn sek" href="https://play.google.com/apps/testing/de.matchcrew.app">Tester werden</a>
-      </div></li>
-      <li><span class="nr">3</span><div>
-        <b>App installieren</b>
-        <small>Kann nach Schritt 2 ein paar Minuten dauern.</small>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=de.matchcrew.app">Im Play Store laden</a>
-      </div></li>
-    </ol>
-    <p class="hinweis"><strong>Wichtig:</strong> Nutze überall dasselbe Google-Konto wie im Play Store auf deinem Handy.</p>
+    <h2>Android-App</h2>
+    <p class="sub">Kostenlos im Play Store.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=de.matchcrew.app">Im Play Store laden</a>
   </section>
 
   <a class="mehr" href="../">
